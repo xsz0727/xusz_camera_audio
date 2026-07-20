@@ -1,0 +1,10 @@
+[
+  {
+    "model": "ClearRealityV1_fp32.onnx",
+    "time": 9.384
+  },
+  {
+    "model": "UltraSharpV2_Lite_fp16.onnx",
+    "time": 103.038
+  }
+]
